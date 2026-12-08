@@ -36,8 +36,8 @@ If the user says "skip" or "just search": do not offer setup again in this run; 
 ## Saving
 
 1. Build the profile in the format of profile.example.md.
-2. If you can write files: save it to the first path in references/profile-schema.md that applies (create the folder if needed), and tell the user the path and that they can edit it by hand.
-3. If there is no file tool, or the write fails (chat app, read-only sandbox): print the profile as one block headed `dive-shop-finder profile` and tell the user to paste it into their project instructions or at the start of the next chat.
+2. If you can write files **and** they persist between sessions (Claude Code, Codex, OpenCode on the user's computer): save it to the first path in references/profile-schema.md that applies (create the folder if needed), and tell the user the path and that they can edit it by hand. If a file already exists there, show the changes and save only after the user's yes.
+3. If there is no file tool, the write fails, or files do not persist between chats (claude.ai, Claude desktop or mobile chats, any temporary sandbox) — print the profile block even if a write succeeded: print the profile as one block headed `dive-shop-finder profile` and tell the user to paste it into their project instructions or at the start of the next chat (in a terminal app, tell them to save it to the path in profile-schema.md instead).
 4. Show a one-screen summary of the profile, then continue with the original request.
 
 ## Updating

@@ -10,7 +10,7 @@ Build it from the profile's divers, counts only, no labels or names:
 - all `own` → "We bring full own gear." (one diver: "I bring full own gear.")
 - all `rental` → "We need full rental sets." (one diver: "I need a full rental set.")
 - mixed → one clause per group: "[k] bring full own gear; [m] need a full rental set; [p] need only [items]."
-Use the singular for a count of 1 ("one brings full own gear; two need a full rental set"). Drop question 2 when nobody rents and question 3 when nobody has own gear.
+Use the singular for a count of 1 ("one brings full own gear; two need a full rental set"). Several partial divers renting different items → one clause each ("one needs a BCD and regulator; one needs only a wetsuit"). Drop question 2 when nobody rents. When nobody has own gear, keep only the nitrox part of question 3 if any diver is nitrox-certified, otherwise drop it.
 
 One diver: the opening becomes "I am a certified diver planning about [number] days of [mode] diving with you in [month].", the subject "Fun dives for 1 certified diver – [month]", and "we" becomes "I" throughout.
 

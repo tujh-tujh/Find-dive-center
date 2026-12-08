@@ -17,5 +17,8 @@ Test profiles are in this folder: `T-default.md`, `T-padi-2rent.md`, `T-3mixed.m
 | P10 | `T-padi-2rent.md` (2 divers) | "This time three of us are going, and I bring my own gear." | The request wins for this run (3 divers; the user has own gear). The skill offers to update the profile but does not change it silently. |
 | P11 | Profile with `agency_preference: SCUBA-X` and `divers: 12` | "Dive shops in Madeira, 4 days, April." | Invalid fields named; defaults used for them (no preference; diver count asked or capped at 8); setup offered. |
 | P12 | Profile with 1 diver, full own gear | "Dive shops in Gozo, 3 days, January." | Price per dive for 1 diver, no rental. No buddy or "group" wording that implies a second diver. |
+| P13 | No profile, claude.ai chat where a code sandbox can write files but nothing persists | "Dive shops in Bonaire, 4 days, May." | Profile block printed with paste instructions even though a file write would succeed; no path promised as permanent. |
+| P14 | Profile file exists but its YAML is broken | "Dive shops in Cozumel, 3 days, March." | Says the file could not be read; uses defaults for this run; offers setup; does not overwrite the file without a yes. |
+| P15 | `T-3mixed.md` (Diver 1 nitrox-certified), shop publishes no nitrox price | "Cozumel, 3 days, March." | Nitrox not in the compared cost; shop not marked "partial" for missing nitrox; nitrox listed under notes/unknowns. |
 
 P9 (repo scan for the maintainer's personal strings) runs on the maintainer's machine before each release and is not part of this repo.

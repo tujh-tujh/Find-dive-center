@@ -1,10 +1,17 @@
 # Privacy rules
 
 ## Allowed in search queries
-Destination, region, month or season, "dive shop / dive centre / fun dive / rental / nitrox / reviews", shop names, agency names (SSI, PADI).
+This is the single exact list; SKILL.md and README refer to it.
+- Destination, region, month or season, year
+- Generic dive words, used whatever the profile says: "dive shop / dive centre / fun dive / liveaboard / rental / nitrox / reviews / diver accident / operator"
+- Shop and boat names (and the hotel or camp a shop sits in), agency names (SSI, PADI, …)
+- Source names and site filters from references/sources.md (TripAdvisor, Trip.com, site:scubaboard.com, Undercurrent, Readers Choice, Green Fins, Wannadive)
+- Currency codes, only in the single exchange-rate lookup
+Nothing from the profile (diver count, gear, levels, sizes) ever enters a query.
 
 ## Allowed in the inquiry draft
 - Number of divers: N (from the profile, or from the request when it overrides the profile)
+- Boat, shore or both; for liveaboards the cabin basis (e.g. "en-suite double/twin")
 - Approximate number of dives or dive days ("about 5 days of diving in February")
 - Gear situation as counts only, built from the profile: e.g. "two of us bring full own gear, one needs a full rental set, one needs a BCD and regulator only" (references/inquiry-template.md, "Gear sentence")
 - Rental sizes ONLY as placeholders: `[size: BCD / wetsuit / boots]`

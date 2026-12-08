@@ -98,6 +98,7 @@ Changed owner confirmed by a source the operator does not control (authority not
 
 ## Output (liveaboard table)
 ```
+Using profile: <n> divers (<gear split>), agency preference <x>, <CUR>
 Liveaboards — <region>, <nights> nights, <month>
 Safety warning: <issuer, bulletin, year — issues> (only if one exists)
 Rates: ...

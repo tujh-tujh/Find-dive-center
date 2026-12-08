@@ -55,7 +55,7 @@ The first time you ask for a dive shop, the skill runs a short setup first and t
 1. **Divers:** how many (1–8), plus each diver's agency, level, rough logged dives and nitrox certification. Divers are labelled Diver 1, Diver 2… and no names are needed.
 2. **Gear:** for each diver, full own gear, full rental, or which items to rent.
 3. **Preferences:** preferred agency, used only to break near-ties; display currency; dives per day; boat, shore or both; how to treat a regulator free-flow that the shop handled well.
-4. **Liveaboards** (asked only the first time you request one): cabin type to compare, ranking (comfort per money, safety then price, or cheapest safe), and whether nitrox counts in the price.
+4. **Liveaboards** (asked only the first time you request one): cabin type to compare, ranking (comfort per dollar, safety then price, or cheapest that passes the safety check), and whether nitrox counts in the price.
 
 Every question has a default, and you can say "skip" to use all of them.
 
@@ -68,7 +68,7 @@ To edit, open the file or say "update my dive profile". If one request differs f
 
 ## Privacy
 
-Search queries contain only the destination, month, diver count, gear split and shop names. The inquiry draft uses placeholders for your name, contact and sizes. The profile never stores names, contacts, age, nationality or health information.
+Search queries contain only the destination, month or season, shop, agency and source names, generic dive words, and currency codes for one exchange-rate lookup (full list in `references/privacy.md`). Nothing from your profile is searched. The inquiry draft uses placeholders for your name, contact and sizes. The profile never stores names, contacts, age, nationality or health information.
 
 ## Tests
 
