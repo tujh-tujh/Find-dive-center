@@ -1,6 +1,7 @@
 ---
 name: dive-shop-finder
 description: Use when planning diving on a vacation and choosing a dive shop, dive centre, dive resort or liveaboard at a destination; comparing dive operators or liveaboard boats, prices, rental gear, comfort or reviews; drafting an inquiry to a dive centre or liveaboard before booking; or setting up or updating a diving profile (divers, certification, gear, agency preference).
+license: CC-BY-NC-4.0 (c) 2026 tujh-tujh, https://github.com/tujh-tujh/Find-dive-center
 ---
 
 # Dive Shop Finder

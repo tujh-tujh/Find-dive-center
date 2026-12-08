@@ -76,4 +76,6 @@ Search queries contain only the destination, month or season, shop, agency and s
 
 ## License
 
-Apache-2.0
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) — © 2026 tujh-tujh.
+
+You may share and adapt this skill for **non-commercial** purposes if you credit the author with a link to this repository, link to the license, and say whether you changed it. For commercial use, ask first via the repository. See `LICENSE` and `NOTICE`.
