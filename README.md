@@ -2,6 +2,22 @@
 
 An AI agent skill for divers who want to find the best dive centre or liveaboard for a holiday. It ranks on safety and quality first, price second and brand last. It works with Claude (Claude Code and claude.ai), OpenAI Codex, OpenCode and other apps that read the open `SKILL.md` skill format.
 
+## 🤿 Dived somewhere? Leave a review for the next diver
+
+This skill can only rank what real divers have written. 🐠 It skips hotel, food and pool comments and scores a shop only after reading at least 3 reviews about its diving. A great little shop with two reviews usually lands under "Insufficient data", sitting next to shops nobody has reviewed at all. 🦀
+
+So after your trip, surface for a minute 🫧 and write about the diving on TripAdvisor, Google Maps or the [ScubaBoard](https://scubaboard.com/community/) forum for the region:
+
+- 🐟 group size, and how the guide looked after the slowest diver
+- 🗺️ the briefing: site, depth, currents, what to do if you lose your buddy
+- 🧰 rental gear: BCD, regulator, computer, wetsuit (did anything leak, hiss or flood?)
+- 🛟 safety on board: oxygen, first aid, radio, a headcount after every dive
+- 💶 what you actually paid and what was included
+
+A few sentences like that help the next diver more than five stars and "amazing!!". Please write it yourself, not with AI 🐙: the skill scores first-hand detail, and other divers read for it too.
+
+Found a wrong ranking, a missed blocker or a destination we handle badly? 🦈 [Open an issue](https://github.com/tujh-tujh/Find-dive-center/issues) with the place and what you expected. Safe diving! 🐢
+
 ## What it does
 
 - Finds dive centres at your destination from the SSI and PADI locators, maps listings, TripAdvisor, ScubaBoard, Undercurrent, Readers Choice and Green Fins.
@@ -15,7 +31,7 @@ An AI agent skill for divers who want to find the best dive centre or liveaboard
 
 It never books, pays or contacts anyone. You get links and a draft to send yourself.
 
-It ranks a shop only after reading at least 3 reviews about its diving. Shops with fewer go under "Insufficient data". If you have dived somewhere, [leave a review](#leave-a-dive-review).
+It ranks a shop only after reading at least 3 reviews about its diving. Shops with fewer go under "Insufficient data". If you have dived somewhere, [leave a review](#-dived-somewhere-leave-a-review-for-the-next-diver).
 
 ## Sample: Dahab, Egypt
 
@@ -72,7 +88,7 @@ git clone https://github.com/tujh-tujh/Find-dive-center.git
 | App | Where to put `skills/dive-shop-finder` |
 |---|---|
 | OpenAI Codex | `~/.agents/skills/dive-shop-finder` (or `.agents/skills/` in a project) |
-| OpenCode | `~/.agents/skills/dive-shop-finder` or `~/.config/opencode/skills/dive-shop-finder` |
+| OpenCode 2 (`@opencode/cli`) and 1.x | `~/.agents/skills/dive-shop-finder`, `~/.config/opencode/skills/dive-shop-finder`, or `.agents/skills/` / `.opencode/skills/` in a project |
 | Claude Code | `~/.claude/skills/dive-shop-finder` (OpenCode reads this folder too) |
 | claude.ai / Claude desktop | Run `bash scripts/package.sh`, then upload `dist/dive-shop-finder.zip` in the Skills section of Claude's settings |
 
@@ -111,22 +127,6 @@ To edit, open the file or say "update my dive profile". If one request differs f
 ## Privacy
 
 Search queries contain only the destination, month or season, shop, agency and source names, generic dive words, and currency codes for one exchange-rate lookup (full list in `references/privacy.md`). Nothing from your profile is searched. The inquiry draft uses placeholders for your name, contact and sizes. The profile never stores names, contacts, age, nationality or health information.
-
-## Leave a dive review
-
-This skill can only rank what other divers have written. It skips hotel, food and pool comments and scores a shop only after reading at least 3 reviews about its diving. A careful small shop with two reviews usually ends up under "Insufficient data" next to shops nobody has reviewed.
-
-After your trip, write a review of the diving itself on TripAdvisor, Google Maps or the [ScubaBoard](https://scubaboard.com/community/) forum for the region. Say what you saw, in your own words:
-
-- group size, and how the guide handled the slowest diver
-- the briefing: site, depth, currents, what to do if separated
-- rental gear condition: BCD, regulator, computer, wetsuit
-- safety on board: oxygen, first aid, radio, headcount after each dive
-- the real price you paid and what was included
-
-A few sentences with these details help the next diver more than five stars and "amazing!". Please write the review yourself, not with AI: the skill scores first-hand detail, and other divers read for it too.
-
-Found a wrong ranking, a missed blocker or a country we don't handle well? [Open an issue](https://github.com/tujh-tujh/Find-dive-center/issues) with the destination and what you expected.
 
 ## Tests
 
