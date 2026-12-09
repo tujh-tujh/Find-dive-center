@@ -1,0 +1,6 @@
+# Personal profiles never belong in the repo
+profile.md
+dist/
+*.zip
+.superpowers/
+.DS_Store
