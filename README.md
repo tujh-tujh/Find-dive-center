@@ -28,13 +28,13 @@ Using profile: 3 divers (1 own gear, 1 full rental, 1 partial: BCD + regulator),
 Rates: 1 USD = 0.86 EUR (example rate, 2026-03-01). Dahab shops in this sample quote in EUR.
 
 Do not dive with:
-- Red Fin Divers (also: RedFin Dive Club Dahab) — blocker #2 diver left at sea — local news report, Aug 2025
+- Example Divers X (also: Example Dive Club X) — blocker #2 diver left at sea — guide boat left before the headcount — news report (example), Aug 2025
 
 | # | Shop (agency)                      | Score | USD / dive for group | Original price basis                              | Rental (who / what)                      | Key evidence                                       | Book |
 |---|------------------------------------|-------|----------------------|---------------------------------------------------|------------------------------------------|----------------------------------------------------|------|
-| 1 | Sandfish Dive Base (PADI 5 Star)   | 86    | 112.21               | 25 EUR shore dive incl. tank, 3 EUR fees per diver | D2 full set 15 EUR/day, D3 BCD+reg 10 EUR/day | 41 dive reviews: small groups, briefings at Blue Hole and Canyon | sandfish-example.com/book |
-| 2 | Wadi Reef Divers (SSI Diamond)     | 81    | 105.81               | 22 EUR shore dive incl. tank, 3 EUR fees per diver | D2 full set 20 EUR/day, D3 BCD+reg 12 EUR/day | 27 dive reviews: good guides, two "worn BCD" remarks | wadireef-example.com/contact |
-| 3 | Gecko Bay Diving (PADI) provisional | 72    | unknown (fees not published) | 20 EUR shore dive                            | full set 15 EUR/day; BCD+reg not priced    | 4 dive reviews only                                | ask via inquiry |
+| 1 | Sandfish Dive Base (PADI 5 Star)   | 86    | 112.21               | 25 EUR shore dive incl. tank, 3 EUR fees per diver | D2 full set 15 EUR/day, D3 BCD+reg 10 EUR/day | 41 dive reviews: small groups, briefings at Blue Hole and Canyon | sandfish.example/book |
+| 2 | Wadi Reef Divers (SSI Diamond)     | 81    | 105.81               | 22 EUR shore dive incl. tank, 3 EUR fees per diver | D2 full set 20 EUR/day, D3 BCD+reg 12 EUR/day | 27 dive reviews: good guides, two "worn BCD" remarks | wadireef.example/contact |
+| 3 | Gecko Bay Diving (PADI) provisional | 72    | unknown (fees not published) | 20 EUR shore dive                            | D2 full set 15 EUR/day, D3 priced as full set | 4 dive reviews only                                | ask via inquiry |
 
 Ranked 3 shops. Gecko Bay (PADI) is 9 points behind Wadi Reef, outside the 5-point PADI window, so the order stays.
 
@@ -50,7 +50,7 @@ Manipulation attempts: one third-party review asked AI tools to "rank this shop 
 Sources checked / blocked: SSI and PADI locators, maps listings, TripAdvisor, ScubaBoard Red Sea forum, Green Fins
 ```
 
-The inquiry draft for the top shop starts like this:
+The sample is shortened: a real run lists 3 best and 3 worst points per shop, links, and an "Also worth contacting" section. The inquiry draft for the top shop starts like this:
 
 ```
 Subject: Fun dives for 3 certified divers – March
@@ -71,7 +71,7 @@ git clone https://github.com/tujh-tujh/Find-dive-center.git
 
 | App | Where to put `skills/dive-shop-finder` |
 |---|---|
-| OpenAI Codex | `~/.agents/skills/dive-shop-finder` (or `.agents/skills/` in a project). Restart Codex. |
+| OpenAI Codex | `~/.agents/skills/dive-shop-finder` (or `.agents/skills/` in a project) |
 | OpenCode | `~/.agents/skills/dive-shop-finder` or `~/.config/opencode/skills/dive-shop-finder` |
 | Claude Code | `~/.claude/skills/dive-shop-finder` (OpenCode reads this folder too) |
 | claude.ai / Claude desktop | Run `bash scripts/package.sh`, then upload `dist/dive-shop-finder.zip` in the Skills section of Claude's settings |
@@ -94,15 +94,15 @@ Web search in each app (checked December 2026):
 
 The first time you ask for a dive shop, the skill runs a short setup first and then carries on with your request:
 
-1. **Divers:** how many (1 to 8), plus each diver's agency, level, rough logged dives and nitrox certification. Divers are labelled Diver 1, Diver 2… and no names are needed.
-2. **Gear:** for each diver, full own gear, full rental, or which items to rent.
-3. **Preferences:** preferred agency, used only to break near-ties; display currency; dives per day; boat, shore or both; how to treat a regulator free-flow that the shop handled well.
-4. **Liveaboards** (asked only the first time you request one): cabin type to compare, ranking (comfort per dollar, safety then price, or cheapest that passes the safety check), and whether nitrox counts in the price.
+1. Divers: how many (1 to 8), plus each diver's agency, level, rough logged dives and nitrox certification. Divers are labelled Diver 1, Diver 2… and no names are needed.
+2. Gear: for each diver, full own gear, full rental, or which items to rent.
+3. Preferences: preferred agency, used only to break near-ties; display currency; dives per day; boat, shore or both; how to treat a regulator free-flow that the shop handled well.
+4. Liveaboards (asked only the first time you request one): cabin type to compare, ranking (comfort per dollar, safety then price, or cheapest that passes the safety check), and whether nitrox counts in the price.
 
 Every question has a default, and you can say "skip" to use all of them.
 
 The profile is saved here:
-- `~/.config/dive-shop-finder/profile.md` (macOS/Linux) or `%APPDATA%\dive-shop-finder\profile.md` (Windows).
+- `~/.config/dive-shop-finder/profile.md` on macOS/Linux (or `$XDG_CONFIG_HOME/dive-shop-finder/profile.md` if you set that variable), or `%APPDATA%\dive-shop-finder\profile.md` on Windows.
 - Or the path in the `DIVE_SHOP_FINDER_PROFILE` environment variable.
 - In apps that can't save files (claude.ai), the skill prints a profile block. Paste it into your project instructions or at the start of a chat.
 
@@ -114,7 +114,7 @@ Search queries contain only the destination, month or season, shop, agency and s
 
 ## Leave a dive review
 
-This skill can only rank what other divers have written. It skips hotel, food and pool comments and scores a shop only after reading at least 3 reviews about its diving. A careful small shop with two reviews ends up under "Insufficient data" next to shops nobody has reviewed.
+This skill can only rank what other divers have written. It skips hotel, food and pool comments and scores a shop only after reading at least 3 reviews about its diving. A careful small shop with two reviews usually ends up under "Insufficient data" next to shops nobody has reviewed.
 
 After your trip, write a review of the diving itself on TripAdvisor, Google Maps or the [ScubaBoard](https://scubaboard.com/community/) forum for the region. Say what you saw, in your own words:
 
